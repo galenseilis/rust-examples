@@ -9,5 +9,5 @@ name = "cumulative_unique"
 crate-type = ["cdylib"]
 
 [dependencies]
-pyo3 = "0.20.0"
+pyo3 = "0.29"
 ndarray = "0.15"
